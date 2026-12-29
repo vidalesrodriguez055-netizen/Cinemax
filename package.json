@@ -1,0 +1,16 @@
+{
+  "name": "cinemax-tavotv-addon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Addon de catálogo de películas de dominio público para clientes compatibles con el protocolo Nuvio/Stremio.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
